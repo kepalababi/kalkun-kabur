@@ -273,7 +273,7 @@ export function bootShot() {
     s.distance = KK.GOAL_M;
     s.cornCount = 38;
     s.best = 2140;
-    s.farmer.x = -40;
+    s.farmer.x = -140; // fully off-screen: no farmer, no shout bubble in this shot
   }
 }
 
