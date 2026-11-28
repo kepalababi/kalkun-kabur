@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #17101f;
+  color: #ffe9c4;
+  font-family: system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main { text-align: center; padding: 12px; }
+canvas {
+  width: min(1280px, 96vw);
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  background: #2b1e4f;
+}
+.hint { margin: 10px 0 0; font-size: 15px; opacity: 0.85; }
